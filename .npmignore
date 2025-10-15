@@ -1,0 +1,13 @@
+# .npmignore
+src/
+*.ts
+!*.d.ts
+test/
+tsconfig.json
+.gitignore
+.npmignore
+.eslintrc.js
+.prettierrc
+jest.config.js
+coverage/
+*.log
